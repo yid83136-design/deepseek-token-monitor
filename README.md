@@ -1,6 +1,7 @@
 # DeepSeek监控助手 | DeepSeek Claude Code Token & Cache Monitor
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+[![CI & Electron Build](https://github.com/yid83136-design/deepseek-token-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/yid83136-design/deepseek-token-monitor/actions/workflows/ci.yml)
 
 > A lightweight tray monitor for Claude Code + DeepSeek token usage, cache hit rate, account balance, and safe one-click diagnostics.
 
@@ -8,7 +9,7 @@
 
 ## Download
 
-Packaged desktop builds are published in [GitHub Releases](https://github.com/a148325128-max/deepseek-token-monitor/releases):
+Packaged desktop builds are published in [GitHub Releases](https://github.com/yid83136-design/deepseek-token-monitor/releases):
 
 - macOS Apple Silicon: `DeepSeek-Monitor-0.1.0-mac-arm64.dmg`
 - Windows x64 portable app: `DeepSeek-Monitor-0.1.0-win-x64.exe`
